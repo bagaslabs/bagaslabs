@@ -1,10 +1,4 @@
 <h1 align="center">Hi 👋, I'm Bagas Wicaksono</h1>
-
-<p align="center">
-  A high school student passionate about programming, networking, and system-level development.<br>
-  Interested in game development, backend systems, and low-level programming.
-</p>
-
 ---
 
 ### 🌱 Currently Learning
