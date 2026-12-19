@@ -1,5 +1,4 @@
 <h1 align="center">Hi 👋, I'm Bagas Wicaksono</h1>
----
 
 ### 🌱 Currently Learning
 - C++
