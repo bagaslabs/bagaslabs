@@ -30,7 +30,7 @@
 
 ### 🐤 I'm an Early
 
-<img width="360" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=bagaslabs&theme=tokyonight&timeZone=Asia%2FJakarta" alt="Productive time" />
+<img width="400" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=bagaslabs&theme=tokyonight&timeZone=Asia%2FJakarta" alt="Productive time" />
 
 </td>
 </tr>
