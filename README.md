@@ -12,18 +12,18 @@
 <tr>
 <td align="center" width="400">
 <h3>🛠 Languages and tools</h3>
-<img src="https://img.shields.io/badge/C-1A1B27?style=flat-square&logo=c&logoColor=70A5FD" alt="C" />
-<img src="https://img.shields.io/badge/C++-1A1B27?style=flat-square&logo=cplusplus&logoColor=70A5FD" alt="C++" />
-<img src="https://img.shields.io/badge/Go-1A1B27?style=flat-square&logo=go&logoColor=70A5FD" alt="Go" />
-<img src="https://img.shields.io/badge/Rust-1A1B27?style=flat-square&logo=rust&logoColor=70A5FD" alt="Rust" />
-<img src="https://img.shields.io/badge/Python-1A1B27?style=flat-square&logo=python&logoColor=70A5FD" alt="Python" />
-<img src="https://img.shields.io/badge/HTML5-1A1B27?style=flat-square&logo=html5&logoColor=70A5FD" alt="HTML5" />
-<img src="https://img.shields.io/badge/CSS3-1A1B27?style=flat-square&logo=css3&logoColor=70A5FD" alt="CSS3" />
-<img src="https://img.shields.io/badge/Git-1A1B27?style=flat-square&logo=git&logoColor=70A5FD" alt="Git" />
+<img src="https://img.shields.io/badge/C-1A1B27?style=for-the-badge&logo=c&logoColor=70A5FD" alt="C" />
+<img src="https://img.shields.io/badge/C%2B%2B-1A1B27?style=for-the-badge&logo=cplusplus&logoColor=70A5FD" alt="C++" />
+<img src="https://img.shields.io/badge/Go-1A1B27?style=for-the-badge&logo=go&logoColor=70A5FD" alt="Go" />
+<img src="https://img.shields.io/badge/Rust-1A1B27?style=for-the-badge&logo=rust&logoColor=70A5FD" alt="Rust" /><br />
+<img src="https://img.shields.io/badge/Python-1A1B27?style=for-the-badge&logo=python&logoColor=70A5FD" alt="Python" />
+<img src="https://img.shields.io/badge/HTML5-1A1B27?style=for-the-badge&logo=html5&logoColor=70A5FD" alt="HTML5" />
+<img src="https://img.shields.io/badge/CSS3-1A1B27?style=for-the-badge&logo=css3&logoColor=70A5FD" alt="CSS3" />
+<img src="https://img.shields.io/badge/Git-1A1B27?style=for-the-badge&logo=git&logoColor=70A5FD" alt="Git" />
 </td>
 <td align="center" width="400">
 <h3>🐤 I'm an Early</h3>
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=bagaslabs&theme=tokyonight&timeZone=Asia%2FJakarta" alt="GitHub productive time" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=bagaslabs&theme=tokyonight&timeZone=Asia%2FJakarta&bg_color=1A1B27&title_color=70A5FD&text_color=A9B1D6&border_color=1A1B27" alt="GitHub productive time" />
 </td>
 </tr>
 <tr>
