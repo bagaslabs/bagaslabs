@@ -4,11 +4,13 @@
 <tr>
 <td align="center" width="800">
 
-## Bagas Wicaksono 👋
+<h1>Hi, I'm Bagas Wicaksono 👋</h1>
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=70A5FD&background=1A1B27&center=true&vCenter=true&width=700&height=50&lines=Learning+C%2B%2B%2C+Rust%2C+and+Go;Interested+in+games%2C+networking%2C+and+backend" alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=70A5FD&background=1A1B27&center=true&vCenter=true&width=700&height=50&lines=Building+things+with+code;Game+development%2C+networking%2C+and+backend" alt="Typing animation" />
 </a>
+
+<br /><br />
 
 <a href="mailto:bagaswko@gmail.com">
   <img src="https://img.shields.io/badge/Email-1A1B27?style=for-the-badge&logo=gmail&logoColor=70A5FD" alt="Email" />
@@ -26,34 +28,14 @@
 
 <table>
 <tr>
-<td align="center" width="390">
+<td align="center" width="800">
 
-### 🌱 Currently learning
-
-<img src="https://img.shields.io/badge/C%2B%2B-1A1B27?style=for-the-badge&logo=cplusplus&logoColor=70A5FD" alt="C++" />
-<img src="https://img.shields.io/badge/Rust-1A1B27?style=for-the-badge&logo=rust&logoColor=70A5FD" alt="Rust" />
-<img src="https://img.shields.io/badge/Go-1A1B27?style=for-the-badge&logo=go&logoColor=70A5FD" alt="Go" />
-
-</td>
-<td align="center" width="390">
-
-### 💻 Interests
-
-🎮 Game Development  
-🌐 Networking  
-⚙️ Backend Development
-
-</td>
-</tr>
-</table>
-
-<table>
-<tr>
-<td align="center">
-
-### 🛠 Languages and tools
+<h3>🛠 Languages and tools</h3>
 
 <img src="https://img.shields.io/badge/C-1A1B27?style=for-the-badge&logo=c&logoColor=70A5FD" alt="C" />
+<img src="https://img.shields.io/badge/C%2B%2B-1A1B27?style=for-the-badge&logo=cplusplus&logoColor=70A5FD" alt="C++" />
+<img src="https://img.shields.io/badge/Go-1A1B27?style=for-the-badge&logo=go&logoColor=70A5FD" alt="Go" />
+<img src="https://img.shields.io/badge/Rust-1A1B27?style=for-the-badge&logo=rust&logoColor=70A5FD" alt="Rust" />
 <img src="https://img.shields.io/badge/Python-1A1B27?style=for-the-badge&logo=python&logoColor=70A5FD" alt="Python" />
 <img src="https://img.shields.io/badge/HTML5-1A1B27?style=for-the-badge&logo=html5&logoColor=70A5FD" alt="HTML5" />
 <img src="https://img.shields.io/badge/CSS3-1A1B27?style=for-the-badge&logo=css3&logoColor=70A5FD" alt="CSS3" />
@@ -65,9 +47,21 @@
 
 <table>
 <tr>
-<td align="center">
+<td align="center" width="800">
 
-### 📊 GitHub stats
+<h3>🐤 I'm an Early</h3>
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=bagaslabs&theme=tokyonight&timeZone=Asia%2FJakarta" alt="GitHub productive time" />
+
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td align="center" width="800">
+
+<h3>📊 GitHub stats</h3>
 
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=bagaslabs&show_icons=true&hide_border=true&bg_color=1A1B27&title_color=70A5FD&text_color=A9B1D6&icon_color=BB9AF7" alt="GitHub stats" />
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bagaslabs&layout=compact&hide_border=true&bg_color=1A1B27&title_color=70A5FD&text_color=A9B1D6" alt="Most used languages" />
