@@ -37,10 +37,7 @@
 </table>
 
 <div align="center">
-
-### 📊 GitHub Stats
-
-[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=bagaslabs&show_icons=true&hide_border=true&bg_color=1A1B27&title_color=70A5FD&text_color=A9B1D6&icon_color=BB9AF7)](https://github.com/bagaslabs)
+  
 [![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=bagaslabs&layout=compact&hide_border=true&bg_color=1A1B27&title_color=70A5FD&text_color=A9B1D6&card_width=495)](https://github.com/bagaslabs)
 
 </div>
