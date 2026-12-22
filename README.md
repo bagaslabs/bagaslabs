@@ -72,6 +72,4 @@
 
 <br /><br />
 
-*Building, learning, and improving one commit at a time.*
-
 </div>
