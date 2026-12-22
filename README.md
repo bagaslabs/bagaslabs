@@ -7,8 +7,6 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=70A5FD&background=1A1B27&center=true&vCenter=true&width=700&height=50&lines=Building+things+with+code;Game+development%2C+networking%2C+and+backend" alt="Typing animation" />
 </a>
 
-<br /><br />
-
 <a href="mailto:bagaswko@gmail.com">
   <img src="https://img.shields.io/badge/Email-1A1B27?style=for-the-badge&logo=gmail&logoColor=70A5FD" />
 </a>
