@@ -35,15 +35,6 @@ Curious about networking, reverse engineering, and understanding how systems wor
   <img src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white" />
   <img src="https://img.shields.io/badge/VS_Code-0078D7?style=for-the-badge&logo=visual-studio-code&logoColor=white" />
 </p>
-<div align="center">
-
-<br/>
-
-<img src="https://streak-stats.demolab.com/?user=bagaslabs&theme=dark&hide_border=false" width="100%" />
-
-<br/> 
-
-</div>
 
 
 [![](https://komarev.com/ghpvc/?username=bagaslabs&icon=0&color=0)](https://visitcount.itsvg.in)
