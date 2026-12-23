@@ -12,7 +12,7 @@
 
 <div align="center">
 Curious about networking, reverse engineering, and understanding how systems work under the hood. I enjoy exploring technical concepts, analyzing software behavior, and experimenting with different technologies.
-</div> <br/>
+</div>
 
 ### Languages & Tools
 
